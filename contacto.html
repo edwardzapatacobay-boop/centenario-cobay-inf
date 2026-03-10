@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<link rel="icon" type="image/x-icon" href="img/cebra.ico">
+<link rel="stylesheet" href="css/estilo.css">
+
+<title>Contacto - Sitio Turístico</title>
+</head>
+<body>
+
+<div class="menu-toggle" id="menu-toggle" style="color:white; font-size:30px; text-align:center; cursor:pointer;">
+<span>Sitio Turístico</span>
+☰
+</div>
+
+<div id="header">
+<ul class="nav">
+<li><a href="index.html">Bienvenida</a></li>
+<li class="submenu">
+    <a href="#">¿Quiénes somos?</a>
+    <ul class="sub-menu">
+        <li><a href="historia.html">Historia</a></li>
+    </ul>
+</li>
+<li class="submenu">
+    <a href="#">Galería</a>
+    <ul class="sub-menu">
+        <li><a href="eventos.html">Galeria</a></li>
+        <li><a href="instalaciones.html">Instalaciones</a></li>
+    </ul>
+</li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+
+<br><br><br>
+
+<center>
+<h1 style="color:#F5C542;">Contáctanos</h1>
+<h2 style="color:#C98900; width:70%; margin:auto; line-height:1.6;">
+Si tienes dudas, sugerencias o quieres más información sobre el Parque Zoológico del Centenario, puedes escribirnos usando el formulario o consultar los datos de contacto abajo.
+</h2>
+</center>
+
+<br>
+
+<!-- FORMULARIO CON FORMSPREE -->
+<center>
+<form action="https://formspree.io/f/xyknkgel" method="POST" style="width:70%; max-width:500px; text-align:left;">
+
+<label for="nombre">Nombre:</label><br>
+<input type="text" id="nombre" name="name" placeholder="Tu nombre" required style="width:100%; padding:8px; margin-bottom:10px;"><br>
+
+<label for="email">Correo electrónico:</label><br>
+<input type="email" id="email" name="_replyto" placeholder="Tu correo" required style="width:100%; padding:8px; margin-bottom:10px;"><br>
+
+<label for="mensaje">Mensaje:</label><br>
+<textarea id="mensaje" name="message" placeholder="Escribe tu mensaje..." required style="width:100%; padding:8px; margin-bottom:10px;" rows="5"></textarea><br>
+
+<input type="submit" value="Enviar" style="padding:10px 20px; background:#F5C542; color:black; border:none; font-weight:bold; cursor:pointer;">
+<input type="reset" value="Borrar" style="padding:10px 20px; background:#aaa; color:black; border:none; font-weight:bold; cursor:pointer;">
+</form>
+</center>
+
+<br><br>
+
+<!-- DATOS DE CONTACTO -->
+<center>
+<h2 style="color:#F5C542;">Otros medios de contacto</h2>
+<p style="color:#C98900;">Teléfono: +52 9992969314</p>
+<p style="color:#C98900;">Correo electrónico:perezaguilarpablogael3@gmail.com</p>
+<p style="color:#C98900;">Dirección: Av. Itzáes s/n x 59, Centro, Mérida, Yucatán, México</p>
+</center>
+
+<br><br>
+<center>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d36730.61385116082!2d-89.63927493202775!3d20.924124106705577!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f5673c14f9bbd45%3A0xa0eab59532056935!2sParque%20Zool%C3%B3gico%20del%20Centenario!5e0!3m2!1sen!2smx!4v1773069467574!5m2!1sen!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</center>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const nav = document.querySelector(".nav");
+
+toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+});
+</script>
+
+<footer class="footer">
+<p>© 2026 Sitio Turístico | Todos los derechos reservados</p>
+<p>Esta página fue creada con fines educativos.</p>
+
+<a href="https://www.facebook.com/share/176WRWh1UZ/" target="_blank">
+<img src="img/face.jpeg" width="40">
+</a>
+
+<a href="http://www.merida.gob.mx/parquesdeconservacion/centenario/" target="_blank">
+<img src="img/ayun.jpeg" width="40">
+</a>
+
+</footer>
+
+</body>
+</html>

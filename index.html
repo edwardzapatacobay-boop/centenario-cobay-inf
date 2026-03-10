@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<link rel="icon" type="image/x-icon" href="img/cebra.ico">
+<link rel="stylesheet" href="css/estilo.css">
+
+<title>Sitio Turístico</title>
+
+</head>
+
+<body>
+
+<script>
+window.onload=function () {
+alert("Hola, bienvenido a nuestro sitio turístico");
+}
+</script>
+
+<div class="menu-toggle" id="menu-toggle" style="color:white; font-size:30px; text-align:center; cursor:pointer;">
+<span>Sitio Turístico</span>
+☰
+</div>
+
+<div id="header">
+
+<ul class="nav">
+
+<li>
+<a href="index.html">Bienvenida</a>
+</li>
+
+<li class="submenu">
+<a href="#">¿Quiénes somos?</a>
+<ul class="sub-menu">
+<li><a href="historia.html">Historia</a></li>
+</ul>
+</li>
+
+<li class="submenu">
+<a href="#">Galería</a>
+<ul class="sub-menu">
+<li><a href="eventos.html">Galeria</a></li>
+<li><a href="instalaciones.html">Instalaciones</a></li>
+</ul>
+</li>
+
+<li>
+<a href="contacto.html">Contacto</a>
+</li>
+
+</ul>
+
+</div>
+
+<br>
+
+<div class="banner">
+<div class="banner-contenedor">
+
+<img src="img/banner1.jpeg" alt="Lugar turístico 1">
+<img src="img/banner2.jpeg" alt="Lugar turístico 2">
+<img src="img/banner1.jpeg" alt="Lugar turístico 3">
+
+</div>
+</div>
+
+<center>
+
+<h1 style="color:#F5C542;">Bienvenido a nuestro sitio turístico</h1>
+
+<h2 style="color:#C98900">
+
+Bienvenido al sitio web dedicado al Parque del Centenario. En esta página podrás conocer más sobre uno de los lugares más representativos y visitados de la ciudad de Mérida. Este parque es un espacio recreativo muy importante para las familias, ya que combina áreas verdes, espacios de convivencia y un zoológico que alberga diversas especies de animales.
+
+<p>A lo largo de este sitio encontrarás información sobre la historia del parque, algunos de los eventos que se realizan en él y las diferentes instalaciones que ofrece para el disfrute de los visitantes. El Parque del Centenario es un lugar ideal para aprender, relajarse y convivir con la naturaleza.</p>
+
+<p>El objetivo de esta página es compartir información sobre este sitio turístico y mostrar por qué es un lugar tan especial para quienes viven en Mérida y para los turistas que visitan la ciudad.</p>
+
+</h2>
+
+<img src="img/nosotros.jpeg" class="zoom" onclick="abrirImagen(this)">
+<img src="img/mapas.jpg" class="zoom" onclick="abrirImagen(this)">
+
+</center>
+
+<!-- VISOR DE IMAGEN -->
+<div id="visor" class="visor" onclick="cerrarImagen()">
+<img id="imagenGrande">
+</div>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const nav = document.querySelector(".nav");
+
+toggle.addEventListener("click", () => {
+nav.classList.toggle("active");
+});
+</script>
+
+<footer class="footer">
+
+<p id="contadorVisitas"></p>
+
+<p>© 2026 Sitio Turístico | Todos los derechos reservados</p>
+
+<p>Esta página fue creada con fines educativos.</p>
+
+
+
+<a href="https://www.facebook.com/share/176WRWh1UZ/" target="_blank">
+<img src="img/face.jpeg" width="40">
+</a>
+
+
+<a href="http://www.merida.gob.mx/parquesdeconservacion/centenario/" target="_blank">
+<img src="img/ayun.jpeg" width="40">
+</a>
+
+
+</footer>
+
+<script>
+let visitas = localStorage.getItem("visitas");
+
+if(visitas == null){
+visitas = 1;
+}else{
+visitas = parseInt(visitas) + 1;
+}
+
+localStorage.setItem("visitas", visitas);
+
+document.getElementById("contadorVisitas").innerText =
+"Esta página ha sido visitada " + visitas + " veces.";
+</script>
+
+<script>
+function abrirImagen(img){
+document.getElementById("visor").style.display = "flex";
+document.getElementById("imagenGrande").src = img.src;
+}
+
+function cerrarImagen(){
+document.getElementById("visor").style.display = "none";
+}
+</script>
+
+</body>
+</html>

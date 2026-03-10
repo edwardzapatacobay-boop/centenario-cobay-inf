@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<link rel="icon" type="image/x-icon" href="img/cebra.ico">
+<link rel="stylesheet" href="css/estilo.css">
+
+<title>Galería</title>
+
+<style>
+
+#visor{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+#visor img{
+max-width:90%;
+max-height:90%;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="header">
+<ul class="nav">
+
+<li><a href="index.html">Bienvenida</a></li>
+
+<li class="submenu">
+<a href="#">¿Quiénes somos?</a>
+<ul class="sub-menu">
+<li><a href="historia.html">Historia</a></li>
+</ul>
+</li>
+
+<li class="submenu">
+<a href="#">Galería</a>
+<ul class="sub-menu">
+<li><a href="eventos.html">Galería</a></li>
+<li><a href="instalaciones.html">Instalaciones</a></li>
+</ul>
+</li>
+
+<li><a href="contacto.html">Contacto</a></li>
+
+</ul>
+</div>
+
+<center>
+
+<h1 style="color:#F5C542">Galería</h1>
+
+<p style="color:#C98900;">Algunas imágenes del Centenario.</p>
+
+<img src="img/lemur.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/jaguar.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/flami.jpeg" class="zoom" width="300" onclick="abrir(this)">
+
+<img src="img/aguila.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/hipo.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/venado.jpeg" class="zoom" width="300" onclick="abrir(this)">
+
+<img src="img/borrego.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/cebra1.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/jaguar2.jpeg" class="zoom" width="300" onclick="abrir(this)">
+
+<img src="img/leon.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/llama.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/tortuga.jpeg" class="zoom" width="300" onclick="abrir(this)">
+
+<img src="img/mono.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/truz.jpeg" class="zoom" width="300" onclick="abrir(this)">
+<img src="img/loro.jpeg" class="zoom" width="300" onclick="abrir(this)">
+
+<img src="img/agua.jpeg" class="zoom" width="300" onclick="abrir(this)">
+
+</center>
+
+<footer class="footer">
+<p>© 2026 Sitio Turístico</p>
+</footer>
+
+<div id="visor" onclick="cerrar()">
+<img id="imgGrande">
+</div>
+
+<script>
+
+function abrir(img){
+var visor = document.getElementById("visor");
+var grande = document.getElementById("imgGrande");
+
+grande.src = img.src;
+visor.style.display = "flex";
+}
+
+function cerrar(){
+document.getElementById("visor").style.display="none";
+}
+
+document.getElementById("imgGrande").onclick = function(event){
+event.stopPropagation();
+}
+
+</script>
+
+</body>
+</html>

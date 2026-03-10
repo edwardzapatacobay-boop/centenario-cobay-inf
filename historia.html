@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<link rel="icon" type="image/x-icon" href="img/cebra.ico">
+<link rel="stylesheet" href="css/estilo.css">
+
+<title>Sitio Turístico</title>
+
+</head>
+
+<body>
+
+<div class="menu-toggle" id="menu-toggle" style="color:white; font-size:30px; text-align:center; cursor:pointer;">
+<span>Sitio Turístico</span>
+☰
+</div>
+
+<div id="header">
+
+<ul class="nav">
+
+<li>
+<a href="index.html">Bienvenida</a>
+</li>
+
+<li class="submenu">
+<a href="#">¿Quiénes somos?</a>
+<ul class="sub-menu">
+<li><a href="historia.html">Historia</a></li>
+</ul>
+</li>
+
+<li class="submenu">
+<a href="#">Galería</a>
+<ul class="sub-menu">
+<li><a href="eventos.html">Galeria</a></li>
+<li><a href="instalaciones.html">Instalaciones</a></li>
+</ul>
+</li>
+
+<li>
+<a href="contacto.html">Contacto</a>
+</li>
+
+</ul>
+
+</div>
+
+<br><br>
+
+<center>
+
+<h1 style="color:#F5C542;">Parque Zoológico del Centenario</h1>
+
+<h2 style="color:#C98900; width:70%; margin:auto; line-height:1.6;">
+
+El Parque Zoológico del Centenario es uno de los lugares más emblemáticos de la ciudad de Mérida, Yucatán. Fue fundado en el año 1910 para conmemorar el centenario de la Independencia de México, motivo por el cual recibe su nombre. En sus inicios el parque funcionó como un jardín botánico donde se plantaron diferentes árboles regionales como flamboyanes, lluvias de oro, zapotes y mangos.
+
+<p>
+Con el paso del tiempo comenzaron a incorporarse animales locales como faisanes, codornices y pavos. Esto marcó el inicio de la transformación del parque hacia un espacio dedicado a la fauna. Posteriormente se agregaron más especies y se construyeron nuevas áreas para su cuidado y exhibición.
+</p>
+
+<p>
+En 1962 el parque fue remodelado y se convirtió oficialmente en zoológico. Se incorporaron animales como jirafas, elefantes, leones, cebras y muchas otras especies. Actualmente el Parque del Centenario cuenta con cientos de animales y es uno de los zoológicos más importantes del sureste de México.
+</p>
+
+<p>
+Además del área de animales, el parque también cuenta con espacios recreativos como juegos infantiles, lago con barcas, teleférico, áreas para picnic y diferentes actividades culturales que lo convierten en un lugar ideal para visitar en familia.
+</p>
+
+</h2>
+
+</center>
+
+<br><br>
+
+<center>
+
+<h2 style="color:#F5C542;">Imágenes del Parque del Centenario</h2>
+
+<img src="img/centenario.jpeg" class="zoom" onclick="abrirImagen(this)">
+
+<img src="img/centenario2.jpeg" class="zoom" onclick="abrirImagen(this)">
+
+<img src="img/centenario3.jpeg" class="zoom" onclick="abrirImagen(this)">
+
+</center>
+
+<br><br>
+
+<!-- VISOR DE IMAGEN -->
+<div id="visor" class="visor" onclick="cerrarImagen()">
+<img id="imagenGrande">
+</div>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const nav = document.querySelector(".nav");
+
+toggle.addEventListener("click", () => {
+nav.classList.toggle("active");
+});
+</script>
+
+<footer class="footer">
+
+<p>© 2026 Sitio Turístico | Todos los derechos reservados</p>
+
+<p>Esta página fue creada con fines educativos.</p>
+
+</footer>
+
+<script>
+
+function abrirImagen(img){
+document.getElementById("visor").style.display = "flex";
+document.getElementById("imagenGrande").src = img.src;
+}
+
+function cerrarImagen(){
+document.getElementById("visor").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>

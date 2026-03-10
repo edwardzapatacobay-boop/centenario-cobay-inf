@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<link rel="icon" type="image/x-icon" href="img/cebra.ico">
+<link rel="stylesheet" href="css/estilo.css">
+
+<title>Instalaciones</title>
+
+</head>
+
+<body>
+
+<div id="header">
+<ul class="nav">
+
+<li><a href="index.html">Bienvenida</a></li>
+
+<li class="submenu">
+<a href="#">¿Quiénes somos?</a>
+<ul class="sub-menu">
+<li><a href="historia.html">Historia</a></li>
+</ul>
+</li>
+
+<li class="submenu">
+<a href="#">Galería</a>
+<ul class="sub-menu">
+<li><a href="eventos.html">Galería</a></li>
+<li><a href="instalaciones.html">Instalaciones</a></li>
+</ul>
+</li>
+
+<li><a href="contacto.html">Contacto</a></li>
+
+</ul>
+</div>
+
+<center>
+
+<h1 style="color: #F5C542;">Instalaciones</h1>
+
+<br><br>
+
+<img src="img/estacion.jpeg" class="zoom" onclick="abrirImagen(this)">
+<img src="img/estacion2.jpeg" class="zoom" onclick="abrirImagen(this)">
+
+<br><br>
+
+<h2 style="color:#F5C542">Video del trenecito del Centenario</h2>
+
+<video width="500" controls>
+<source src="video/tren.mp4" type="video/mp4">
+Tu navegador no soporta video.
+</video>
+
+<p style="color:#C98900">
+El trenecito del Parque Zoológico del Centenario es una de las atracciones más emblemáticas y queridas de la ciudad de Mérida, Yucatán. Se encuentra dentro del parque del Centenario y ofrece a los visitantes un recorrido divertido por diferentes áreas del zoológico y del parque.
+
+El trenecito fue inaugurado el 7 de mayo de 1955, gracias a una iniciativa de un grupo de damas de la sociedad de la época que buscaban crear una nueva forma de entretenimiento para las familias que visitaban el parque. Desde entonces se ha convertido en una tradición para muchas generaciones de meridanos.
+</p>
+
+<br><br>
+
+<img src="img/centenario2.jpeg" class="zoom" onclick="abrirImagen(this)">
+<img src="img/juegos.jpeg" class="zoom" onclick="abrirImagen(this)">
+<img src="img/zoo.jpeg" class="zoom" onclick="abrirImagen(this)">
+
+<p style="color:#C98900">
+El área de juegos del Parque del Centenario en Mérida es uno de los espacios más visitados por las familias que acuden al parque. Esta zona está diseñada especialmente para que los niños puedan divertirse y realizar actividades recreativas al aire libre mientras los adultos descansan o conviven con la familia.
+
+En esta área se encuentran juegos infantiles y juegos mecánicos, además de espacios abiertos donde los niños pueden correr, jugar y convivir con otros visitantes. También hay zonas cercanas con kiosco, áreas de picnic y lugares para descansar bajo la sombra de los árboles.
+</p>
+
+<br><br>
+
+<img src="img/descanso.jpeg" class="zoom" onclick="abrirImagen(this)">
+<img src="img/agua.jpeg" class="zoom" onclick="abrirImagen(this)">
+<img src="img/centenario3.jpeg" class="zoom" onclick="abrirImagen(this)">
+
+<p style="color:#C98900">
+Las zonas de convivencia del Parque del Centenario en Mérida están diseñadas para que las familias y visitantes puedan descansar, convivir y disfrutar del ambiente natural del parque. Entre estos espacios destacan el lago, los comedores y la plaza central, que son puntos muy visitados dentro del lugar.
+
+Uno de los espacios más representativos es el lago del parque, donde los visitantes pueden sentarse cerca del agua, observar el paisaje y disfrutar de un ambiente tranquilo rodeado de árboles y áreas verdes. Este lugar es ideal para descansar después de recorrer el zoológico o pasear por el parque.
+
+También se encuentran los comedores y áreas de picnic, donde las familias pueden sentarse a comer, convivir o simplemente tomar un descanso.
+</p>
+
+</center>
+
+<!-- VISOR DE IMAGEN -->
+<div id="visor" class="visor" onclick="cerrarImagen()">
+<img id="imagenGrande">
+</div>
+
+<footer class="footer">
+<p>© 2026 Sitio Turístico</p>
+</footer>
+
+<script>
+
+function abrirImagen(img){
+document.getElementById("visor").style.display = "flex";
+document.getElementById("imagenGrande").src = img.src;
+}
+
+function cerrarImagen(){
+document.getElementById("visor").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
